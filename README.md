@@ -1,6 +1,6 @@
 # Hi, I'm Melike Yılmaz 👋
 
-### Aspiring Data Analyst | Physics Student | Management Information Systems
+### Data Analyst | Physics Student | Management Information Systems
 
 I am a Physics undergraduate at Bursa Uludağ University and a Management Information Systems student at Istanbul University. I am interested in turning data into meaningful insights and connecting analytical thinking with real business problems.
 
@@ -20,17 +20,26 @@ My background in physics supports a quantitative and problem-solving approach, w
 - 🤖 **Additional interests:** Artificial Intelligence, computational science, and quantum technologies
 - 🌱 **Currently developing:** Data analysis, programming, and data-driven problem solving
 
+## Skills & Technologies
+
+- **Data & AI:** Python, Jupyter Notebook, Data Analysis / EDA, Machine Learning
+- **Web Development:** JavaScript, TypeScript, HTML/CSS
+- **Tools & Workflow:** Git & GitHub
+- **Specialized Interests:** Quantum Computing
+
 ## Projects
 
 Here are some areas represented in my repositories:
 
 | Project | Focus |
 | --- | --- |
-| [Video Game Sales Analysis](https://github.com/Mell03y/Mell03y) | Exploratory data analysis |
-| [Loan Applications Analysis](https://github.com/Mell03y/Mell03y) | Working with application and financial datasets |
-| [Used Phone Data Analysis](https://github.com/Mell03y/Mell03y) | Exploring factors related to second-hand device data |
-| [Fashion MNIST](https://github.com/Mell03y/Mell03y) | Introductory machine learning |
+| [Video Game Sales Analysis](https://github.com/Mell03y/Mell03y/blob/main/MEL%C4%B0KE_YILMAZ_EDA_VideoGameSales.ipynb) | Exploratory data analysis |
+| [Loan Applications Analysis](https://github.com/Mell03y/Mell03y/blob/main/loan_applications_dataset.ipynb) | Working with application and financial datasets |
+| [Used Phone Data Analysis](https://github.com/Mell03y/Mell03y/blob/main/used_phone_data_analysis.ipynb) | Exploring factors related to second-hand device data |
+| [Fashion MNIST](https://github.com/Mell03y/Mell03y/blob/main/Fashion_MNIST_dataset.ipynb) | Introductory machine learning |
 | [MyReadingCorner](https://github.com/Mell03y/MyReadingCorner) | A JavaScript reading-tracker application |
+| [RL-RC-Filters](https://github.com/Mell03y/RL-RC-Filters) | Interactive RL and RC filter simulator built with TypeScript |
+| [Son-Mesaj](https://github.com/Mell03y/Son-Mesaj) | Interactive 2D detective and evidence-solving game built with TypeScript |
 
 *I am continuously improving project documentation and adding context, methods, and findings to make my work easier to explore.*
 
