@@ -33,13 +33,50 @@ Here are some areas represented in my repositories:
 
 | Project | Focus |
 | --- | --- |
-| [Video Game Sales Analysis](https://github.com/Mell03y/Mell03y/blob/main/MEL%C4%B0KE_YILMAZ_EDA_VideoGameSales.ipynb) | Exploratory data analysis |
-| [Loan Applications Analysis](https://github.com/Mell03y/Mell03y/blob/main/loan_applications_dataset.ipynb) | Working with application and financial datasets |
+| [Video Game Sales Analysis](https://github.com/Mell03y/Mell03y/blob/main/video_game_sales_eda.ipynb) | Exploratory data analysis |
+| [Loan Applications Analysis](https://github.com/Mell03y/Mell03y/blob/main/loan_applications_analysis.ipynb) | Working with application and financial datasets |
 | [Used Phone Data Analysis](https://github.com/Mell03y/Mell03y/blob/main/used_phone_data_analysis.ipynb) | Exploring factors related to second-hand device data |
-| [Fashion MNIST](https://github.com/Mell03y/Mell03y/blob/main/Fashion_MNIST_dataset.ipynb) | Introductory machine learning |
+| [Fashion MNIST](https://github.com/Mell03y/Mell03y/blob/main/fashion_mnist_classification.ipynb) | Introductory machine learning |
 | [MyReadingCorner](https://github.com/Mell03y/MyReadingCorner) | A JavaScript reading-tracker application |
 | [RL-RC-Filters](https://github.com/Mell03y/RL-RC-Filters) | Interactive RL and RC filter simulator built with TypeScript |
 | [Son-Mesaj](https://github.com/Mell03y/Son-Mesaj) | Interactive 2D detective and evidence-solving game built with TypeScript |
+
+## Data Science & AI Notebooks
+
+A curated index of Python, NumPy, Pandas, data visualization, exploratory data analysis, machine learning, and generative AI notebooks in this repository:
+
+### Python Fundamentals
+- [Python Basics & Variables](https://github.com/Mell03y/Mell03y/blob/main/python_basics_variables.ipynb)
+- [Python Data Types & Collections](https://github.com/Mell03y/Mell03y/blob/main/python_data_types_and_collections.ipynb)
+- [Python Conditionals & Loops](https://github.com/Mell03y/Mell03y/blob/main/python_conditionals_and_loops.ipynb)
+
+### NumPy, Pandas & Data Visualization
+- [NumPy Fundamentals & Grade Analysis](https://github.com/Mell03y/Mell03y/blob/main/numpy_fundamentals_and_grade_analysis.ipynb)
+- [Pandas Series & DataFrames](https://github.com/Mell03y/Mell03y/blob/main/pandas_series_and_dataframes.ipynb)
+- [Student Grades Visualization (Matplotlib & Seaborn)](https://github.com/Mell03y/Mell03y/blob/main/student_grades_visualization_matplotlib_seaborn.ipynb)
+
+### Exploratory Data Analysis (EDA)
+- [Video Game Sales EDA](https://github.com/Mell03y/Mell03y/blob/main/video_game_sales_eda.ipynb)
+- [Loan Applications Analysis](https://github.com/Mell03y/Mell03y/blob/main/loan_applications_analysis.ipynb)
+- [Used Phone Data Analysis](https://github.com/Mell03y/Mell03y/blob/main/used_phone_data_analysis.ipynb)
+- [Titanic Exploratory Data Analysis](https://github.com/Mell03y/Mell03y/blob/main/titanic_exploratory_data_analysis.ipynb)
+
+### Machine Learning & Classification
+- [Fashion MNIST Classification](https://github.com/Mell03y/Mell03y/blob/main/fashion_mnist_classification.ipynb)
+- [Cancer Classification (Logistic Regression)](https://github.com/Mell03y/Mell03y/blob/main/cancer_classification_logistic_regression.ipynb)
+- [Cancer Classification (Naive Bayes)](https://github.com/Mell03y/Mell03y/blob/main/cancer_classification_naive_bayes.ipynb)
+- [Credit Application Approval Prediction](https://github.com/Mell03y/Mell03y/blob/main/credit_application_approval_prediction.ipynb)
+- [E-Commerce Return Prediction](https://github.com/Mell03y/Mell03y/blob/main/ecommerce_return_prediction.ipynb)
+- [Flight Ticket Price Prediction](https://github.com/Mell03y/Mell03y/blob/main/flight_ticket_price_prediction.ipynb)
+- [Iris Classification (Naive Bayes)](https://github.com/Mell03y/Mell03y/blob/main/iris_classification_naive_bayes.ipynb)
+- [Logistic Regression Classification](https://github.com/Mell03y/Mell03y/blob/main/logistic_regression_classification.ipynb)
+- [SMS Fraud Classification (Naive Bayes)](https://github.com/Mell03y/Mell03y/blob/main/sms_fraud_classification_naive_bayes.ipynb)
+- [Telecom Customer Churn (Logistic Regression)](https://github.com/Mell03y/Mell03y/blob/main/telecom_customer_churn_logistic_regression.ipynb)
+
+### Generative AI, LangChain & Gemini
+- [CV Analysis](https://github.com/Mell03y/Mell03y/blob/main/CV_analysis.ipynb)
+- [LangChain & Gemini Store Assistant Agent](https://github.com/Mell03y/Mell03y/blob/main/langchain_gemini_store_assistant_agent.ipynb)
+- [Gemini RAG Agent with Memory & Gradio](https://github.com/Mell03y/Mell03y/blob/main/gemini_rag_agent_with_memory_and_gradio.ipynb)
 
 *I am continuously improving project documentation and adding context, methods, and findings to make my work easier to explore.*
 
