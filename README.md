@@ -1,121 +1,57 @@
-# MELIKE-YILMAZ
-<div align="center">
-
 # Hi, I'm Melike Yılmaz 👋
 
-### Physics Student · Quantum Technologies · Computational Science
+### Aspiring Data Analyst | Physics Student | Management Information Systems
 
-I am a physics student interested in understanding physical systems through
-**theoretical analysis, numerical methods, and quantum computing tools**.
+I am a Physics undergraduate at Bursa Uludağ University and a Management Information Systems student at Istanbul University. I am interested in turning data into meaningful insights and connecting analytical thinking with real business problems.
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square\&logo=gmail\&logoColor=white)](mailto:YOUR_EMAIL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](YOUR_LINKEDIN_URL)
-[![ORCID](https://img.shields.io/badge/ORCID-Profile-A6CE39?style=flat-square\&logo=orcid\&logoColor=white)](YOUR_ORCID_URL)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square\&logo=googlescholar\&logoColor=white)](YOUR_GOOGLE_SCHOLAR_URL)
+My background in physics supports a quantitative and problem-solving approach, while my studies in management information systems help me understand the role of data and technology in organizations.
 
-</div>
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:melikeeyilmaz03@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/melike-y-2056b6198/)
 
 ---
 
 ## About Me
 
-I am building an interdisciplinary academic background at the intersection of
-**physics, programming, and quantum technologies**.
+- 🎓 **Education:** B.Sc. in Physics — Bursa Uludağ University
+- 🎓 **Education:** Management Information Systems — Istanbul University (Open Education)
+- 📍 **Location:** Bursa, Türkiye
+- 📊 **Career interests:** Data Analytics, Business Analysis, and Business Intelligence
+- 🤖 **Additional interests:** Artificial Intelligence, computational science, and quantum technologies
+- 🌱 **Currently developing:** Data analysis, programming, and data-driven problem solving
 
-My current studies focus on quantum mechanics, nuclear and radiation physics, mathematical methods in physics, and introductory quantum computing. I am especially interested in using computational tools to model, analyse, and better understand complex physical systems.
+## Projects
 
-* 🎓 **Education:** B.Sc. in Physics
-* 📍 **Location:** Türkiye
-* 🔭 **Current focus:** Quantum mechanics, quantum computing, and computational physics
-* 🌱 **Currently learning:** Qiskit, scientific programming, numerical methods, and data analysis
-* 🎯 **Academic goal:** Contributing to research in quantum technologies and computational science
+Here are some areas represented in my repositories:
 
----
+| Project | Focus |
+| --- | --- |
+| [Video Game Sales Analysis](https://github.com/Mell03y/Mell03y) | Exploratory data analysis |
+| [Loan Applications Analysis](https://github.com/Mell03y/Mell03y) | Working with application and financial datasets |
+| [Used Phone Data Analysis](https://github.com/Mell03y/Mell03y) | Exploring factors related to second-hand device data |
+| [Fashion MNIST](https://github.com/Mell03y/Mell03y) | Introductory machine learning |
+| [MyReadingCorner](https://github.com/Mell03y/MyReadingCorner) | A JavaScript reading-tracker application |
 
-## Research Interests
+*I am continuously improving project documentation and adding context, methods, and findings to make my work easier to explore.*
 
-| Area                      | Topics of Interest                                                               |
-| ------------------------- | -------------------------------------------------------------------------------- |
-| **Quantum Mechanics**     | Wave functions, operators, expectation values, angular momentum, quantum states  |
-| **Quantum Computing**     | Qubits, quantum gates, quantum circuits, measurement, quantum algorithms         |
-| **Nuclear Physics**       | Nuclear structure, binding energy, spin–parity, radioactive decay, spectroscopy  |
-| **Radiation Physics**     | Radiation–matter interactions, decay processes, particle and photon interactions |
-| **Computational Physics** | Numerical modelling, simulation, scientific programming, data analysis           |
-| **Nanoscience**           | Nanoscale physical systems, materials, and emerging technologies                 |
+## Learning & Interests
 
----
+- **Data analysis:** Exploring datasets, asking analytical questions, and communicating findings
+- **Programming:** Python and JavaScript projects
+- **Business perspective:** Understanding processes and supporting decisions with data
+- **Artificial intelligence:** Learning about practical AI applications
+- **Scientific thinking:** Mathematics, modelling, and computational approaches
 
-## Technical Skills
+## Education & Learning
 
-### Programming and Query Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,mysql" alt="Python, C++, SQL" />
-</p>
-
-* **Python:** Scientific computing, basic data analysis, algorithm implementation
-* **C++:** Problem solving, control structures, functions, arrays, matrices, and object-oriented foundations
-* **SQL:** Relational databases, queries, filtering, grouping, joins, and data manipulation
-
-### Quantum Computing
-
-* Qiskit fundamentals
-* Quantum circuit construction
-* Single-qubit and multi-qubit gates
-* Bell states and entanglement
-* Measurement and basic simulation
-* Introductory quantum algorithms
-
-### Scientific and Academic Skills
-
-* Mathematical modelling
-* Analytical problem solving
-* Literature review
-* Technical report writing
-* Scientific presentation
-* LaTeX and Markdown
-* Data interpretation
+- Physics — Bursa Uludağ University
+- Management Information Systems — Istanbul University
+- Introduction to Data Science and Artificial Intelligence — Miuul
+- From Idea to Startup with AI — Europe Coding School (December 2026)
+- Quantum Computing & Programming — QWorld / QTurkey (QBronze and QPrep)
 
 ---
 
-Relevant coursework:
+I believe that combining scientific thinking, technology, and business understanding can lead to better questions and more useful decisions.
 
-* Quantum Mechanics
-* Nuclear Physics
-* Radiation Physics
-* Mathematical Physics
-* Classical Mechanics
-* Electromagnetic Theory
-* Programming with C++
-* Database Management Systems
-
----
-
-## Current Academic Focus
-
-```text
-Quantum Mechanics
-├── Operators and observables
-├── Wave functions and probability
-├── Angular momentum
-└── Quantum systems
-
-Quantum Computing
-├── Qubits and quantum states
-├── Quantum gates
-├── Quantum circuits
-└── Qiskit
-
-Computational Science
-├── Python and C++
-├── Numerical methods
-├── Data analysis
-└── Scientific modelling
-```
----
-
-<div align="center">
-
-*"Exploring physical systems through mathematics, computation, and quantum science."*
-
-</div>
+Thanks for visiting my profile!
